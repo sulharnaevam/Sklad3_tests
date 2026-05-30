@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sklad1Tests", "Sklad1Tests.csproj", "{E93475E3-6A2A-4964-8775-CA09B03CA977}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sklad1", "..\..\..\Desktop\Sklad3-master\Sklad3-master\Sklad1_final_teammate_tz_fix\Sklad1\Sklad1.csproj", "{A50832C8-C4B6-CDAB-D273-DE91A87CE534}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E93475E3-6A2A-4964-8775-CA09B03CA977}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E93475E3-6A2A-4964-8775-CA09B03CA977}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E93475E3-6A2A-4964-8775-CA09B03CA977}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E93475E3-6A2A-4964-8775-CA09B03CA977}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A50832C8-C4B6-CDAB-D273-DE91A87CE534}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A50832C8-C4B6-CDAB-D273-DE91A87CE534}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A50832C8-C4B6-CDAB-D273-DE91A87CE534}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A50832C8-C4B6-CDAB-D273-DE91A87CE534}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC18CC4E-5336-44D7-977E-96A509C4CAD6}
+	EndGlobalSection
+EndGlobal
